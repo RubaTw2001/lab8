@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 8 - Library Statistics</title>
+</head>
+<body>
+    <h1>Library Statistics</h1>
+    <div style="background: #f9f9f9; padding: 20px; border-radius: 8px;">
+        <ul>
+            <li><strong>Total Books:</strong> {{ stats.id__count }}</li>
+            <li><strong>Total Price Sum:</strong> {{ stats.price__sum }}</li>
+            <li><strong>Average Price:</strong> {{ stats.price__avg }}</li>
+            <li><strong>Highest Price:</strong> {{ stats.price__max }}</li>
+            <li><strong>Lowest Price:</strong> {{ stats.price__min }}</li>
+        </ul>
+    </div>
+    <br>
+    <a href="/books/lab8/task5">Refresh Data</a>
+</body>
+</html>

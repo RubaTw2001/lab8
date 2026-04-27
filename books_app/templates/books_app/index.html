@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 8 Menu</title>
+    <style>
+        body { font-family: Arial; margin: 50px; background-color: #f4f4f4; }
+        .menu-card { background: white; padding: 20px; border-radius: 10px; shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; }
+        ul { list-style: none; padding: 0; }
+        li { margin: 15px 0; border-bottom: 1px solid #eee; padding-bottom: 10px; }
+        a { text-decoration: none; color: #007bff; font-weight: bold; font-size: 18px; }
+        a:hover { color: #0056b3; }
+        .admin-link { color: #dc3545; }
+    </style>
+</head>
+<body>
+    <div class="menu-card">
+        <h1>Lab 8 Project Menu</h1>
+        <ul>
+            <li><a href="/books/lab8/task1">Task 1: Books (Price <= 80)</a></li>
+            <li><a href="/books/lab8/task2">Task 2: Editions > 3 & 'co'</a></li>
+            <li><a href="/books/lab8/task3">Task 3: Exclusion (NOT Task 2)</a></li>
+            <li><a href="/books/lab8/task4">Task 4: Ordered Books by Title</a></li>
+            <li><a href="/books/lab8/task5">Task 5: Library Statistics (Aggregation)</a></li>
+            <li><a href="/books/lab8/task7">Task 7: Students per City</a></li>
+            <li><a href="/admin/" class="admin-link">→ Open Admin Dashboard (Add Data)</a></li>
+        </ul>
+    </div>
+</body>
+</html>

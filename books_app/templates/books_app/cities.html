@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 8 - Students per City</title>
+</head>
+<body>
+    <h1>Students Distribution by City</h1>
+    <ul>
+        {% for city in cities %}
+            <li><strong>City: {{ city.city }}</strong> - Number of Students: {{ city.num_students }}</li>
+        {% empty %}
+            <li>No data available.</li>
+        {% endfor %}
+    </ul>
+    <br>
+    <a href="/books/lab8/task7">Reload Cities Data</a>
+</body>
+</html>
